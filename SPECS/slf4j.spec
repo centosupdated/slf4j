@@ -32,7 +32,7 @@
 
 Name:           slf4j
 Version:        1.7.30
-Release:        12%{?dist}
+Release:        13%{?dist}
 Summary:        Simple Logging Facade for Java
 # the log4j-over-slf4j and jcl-over-slf4j submodules are ASL 2.0, rest is MIT
 License:        MIT and ASL 2.0
@@ -195,6 +195,9 @@ cp -pr target/site/* $RPM_BUILD_ROOT%{_defaultdocdir}/%{name}-manual
 %{_defaultdocdir}/%{name}-manual
 
 %changelog
+* Mon Jan 30 2023 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.7.30-13
+- Rebuild to regenerate auto-requires
+
 * Tue Aug 10 2021 Mohan Boddu <mboddu@redhat.com> - 1.7.30-12
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
